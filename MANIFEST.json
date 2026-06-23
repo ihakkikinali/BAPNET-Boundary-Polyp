@@ -1,0 +1,110 @@
+{
+  "notebooks": [
+    "01_nb1_cnn_baselines.ipynb",
+    "02_nb2_pvt_transformer_E4-E7.ipynb",
+    "03_nb3_boundary_loss_dev.ipynb",
+    "04_nb4_tta_evaluation.ipynb",
+    "05_nb5_multiseed_E7.ipynb",
+    "06_nb6_E8_bapnet_aux.ipynb",
+    "07_nb7_E4_multiseed.ipynb",
+    "08_nb8_boundary_metrics.ipynb",
+    "09_nb8fix_boundary_metrics_full.ipynb",
+    "10_nb9_E9_proposed_model.ipynb",
+    "11_nb10_boundary_metrics_E9.ipynb",
+    "12_nb11_statistical_tests.ipynb",
+    "13_nb12_sota_fair_protocol.ipynb",
+    "14_nb16_augmentation_ablation.ipynb",
+    "15_nb13fix_hp_sensitivity.ipynb",
+    "16_nb13b_hp_multiseed.ipynb",
+    "17_nb14_size_stratified.ipynb",
+    "18_nb15_qualitative_figures.ipynb",
+    "19_nb16b_misnet_protocol.ipynb",
+    "20_nb17_swin_backbone.ipynb"
+  ],
+  "results": {
+    "nb12_sota_fair_protocol": [
+      "nb12_fair_protocol.csv"
+    ],
+    "nb16_augmentation_ablation": [
+      "nb16_aug_ablation_chart.png",
+      "nb16_aug_ablation_delta.csv",
+      "nb16_aug_ablation_seed42.csv"
+    ],
+    "nb17_swin_backbone": [
+      "nb17_swin_per_seed.csv",
+      "nb17_swin_summary.json",
+      "nb17_swin_summary_3seed.csv"
+    ],
+    "nb1_cnn_baselines": [
+      "data_split.json",
+      "history_efficientnet_b4.csv",
+      "history_resnet101.csv",
+      "history_resnet50.csv",
+      "nb1_baseline_results.csv",
+      "nb1_sample_predictions.png",
+      "nb1_training_curves.png"
+    ],
+    "nb2_pvt_transformer": [
+      "history_E4_PVT_BCEDice.csv",
+      "history_E5_ResNet50_Bound.csv",
+      "history_E6_PVT_Bound.csv",
+      "history_E7_PVT_Bound_CBAM.csv",
+      "nb2_ablation_analysis.png",
+      "nb2_ablation_results.csv",
+      "nb2_full_comparison.csv"
+    ],
+    "nb5_multiseed_E7": [
+      "nb5_multiseed_chart.png",
+      "nb5_multiseed_summary.csv",
+      "nb5_per_seed_results.csv"
+    ],
+    "nb6_E8_bapnet_aux": [
+      "nb6_chart.png",
+      "nb6_per_seed_results.csv",
+      "nb6_summary.csv"
+    ],
+    "nb7_E4_multiseed": [
+      "nb7_e4_per_seed.csv",
+      "nb7_e4_summary.csv",
+      "nb7_three_way_comparison.png"
+    ],
+    "nb8_boundary_metrics": [
+      "nb8_aggregate_metrics.csv",
+      "nb8_bootstrap_ci.csv",
+      "nb8_boundary_metrics.png",
+      "nb8_per_image_metrics.csv",
+      "nb8_wilcoxon_results.csv"
+    ],
+    "nb8fix_boundary_full": [
+      "nb8_aggregate_metrics_FULL.csv",
+      "nb8_per_image_metrics_FULL.csv",
+      "nb8_wilcoxon_results_FULL.csv",
+      "nb8fix_e7seed42.csv"
+    ],
+    "nb9_E9_proposed": [
+      "nb9_e9_comparison.png",
+      "nb9_e9_per_seed.csv",
+      "nb9_e9_summary.csv"
+    ]
+  },
+  "configs": [
+    "data_split.json"
+  ],
+  "figures": [
+    "nb16_aug_ablation_chart.png",
+    "nb1_sample_predictions.png",
+    "nb1_training_curves.png",
+    "nb2_ablation_analysis.png",
+    "nb5_multiseed_chart.png",
+    "nb6_chart.png",
+    "nb7_three_way_comparison.png",
+    "nb8_boundary_metrics.png",
+    "nb9_e9_comparison.png"
+  ],
+  "root_files": [
+    "README.md",
+    "WEIGHTS.md",
+    "MANIFEST.json",
+    ".gitignore"
+  ]
+}

@@ -1,0 +1,11 @@
+# Trained model weights (hosted separately — see WEIGHTS.md)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# System files
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

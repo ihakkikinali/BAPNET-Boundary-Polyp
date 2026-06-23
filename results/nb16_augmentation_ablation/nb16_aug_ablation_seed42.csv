@@ -1,0 +1,6 @@
+aug_config,aug_label,best_val_dice,CVC-ColonDB_dice,CVC-ColonDB_iou,ETIS_dice,ETIS_iou,CVC-300_dice,CVC-300_iou
+A0_geometric,A0: Geometric only,0.9633,0.8062,0.7292,0.8196,0.7386,0.899,0.8349
+A1_color,A1: +Color (CJ/BC/HSV),0.9637,0.8077,0.7306,0.8322,0.755,0.902,0.8367
+A2_blur_noise,A2: +Blur+Noise,0.9639,0.8096,0.7295,0.8315,0.7553,0.8938,0.8269
+A3_clahe_gamma,A3: +CLAHE+Gamma,0.9632,0.7956,0.7209,0.8303,0.7544,0.894,0.8298
+A4_full_dg,A4: Full DG (=E9),0.9619,0.8139,0.7374,0.847,0.7721,0.8941,0.8297

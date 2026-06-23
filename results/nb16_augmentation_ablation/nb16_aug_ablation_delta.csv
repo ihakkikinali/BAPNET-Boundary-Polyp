@@ -1,0 +1,6 @@
+aug_label,dCVC-ColonDB_pp,dETIS_pp,dCVC-300_pp
+A0: Geometric only,0.0,0.0,0.0
+A1: +Color (CJ/BC/HSV),0.15,1.26,0.3
+A2: +Blur+Noise,0.34,1.19,-0.52
+A3: +CLAHE+Gamma,-1.06,1.07,-0.5
+A4: Full DG (=E9),0.77,2.74,-0.49

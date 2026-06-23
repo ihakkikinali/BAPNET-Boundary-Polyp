@@ -1,0 +1,5 @@
+experiment,test_dice,test_iou,test_recall,test_precision
+E4_PVT_BCEDice,0.941,0.8944,0.9342,0.9567
+E7_PVT_Bound_CBAM,0.935,0.8865,0.9282,0.9547
+E6_PVT_Bound,0.9325,0.8851,0.9238,0.9574
+E5_ResNet50_Bound,0.914,0.8613,0.9096,0.9461

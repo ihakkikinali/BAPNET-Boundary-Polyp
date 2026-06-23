@@ -1,0 +1,4 @@
+model,best_val_dice,test_dice,test_iou,test_recall,test_precision
+resnet50,0.9354,0.9277,0.8777,0.9231,0.9494
+resnet101,0.9336,0.9063,0.8548,0.8963,0.9533
+efficientnet_b4,0.9205,0.9048,0.8433,0.9011,0.9357
